@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-page="contact">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — Favour Ayomide Measharu</title>
+    <meta name="description" content="Contact Favour Ayomide Measharu, frontend developer in Benin City: email, phone, WhatsApp and GitHub." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="curtain" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"></div>
+
+    <!-- Liquid background: blobs merged by an SVG "goo" filter -->
+    <svg width="0" height="0" aria-hidden="true" focusable="false">
+      <filter id="goo">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="22" result="b" />
+        <feColorMatrix
+          in="b"
+          values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -11"
+        />
+      </filter>
+    </svg>
+    <div class="liquid" aria-hidden="true">
+      <i class="blob b1"></i><i class="blob b2"></i
+      ><i class="blob b3 follow"></i>
+    </div>
+
+    <header class="glass-bar">
+      <div class="wrap">
+        <nav aria-label="Main">
+          <a class="logo" href="#top">Favour<b>.</b></a>
+          <ul id="nav-links"></ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section wrap contact-page">
+      <p class="eyebrow" data-reveal>Contact</p>
+      <h1 class="page-title" data-split>Let's talk.</h1>
+      <p class="sub" data-reveal>Have a project in mind, need a frontend developer for your team, or looking for an enthusiastic learner to join your internship programme? I'd love to connect! Feel free to reach out through any of the channels below.</p>
+      <div class="contact-grid">
+        <div class="reach" id="reach"></div>
+        <form class="glass form" id="msg" data-reveal>
+          <h2>Send a message.</h2>
+          <label for="c-name">Your name</label>
+          <input id="c-name" type="text" autocomplete="name" />
+          <label for="c-msg">Message</label>
+          <textarea id="c-msg" rows="5"></textarea>
+          <a class="btn pri liquid-btn" id="send" href="#" target="_blank" rel="noopener"><span>Send on WhatsApp</span></a>
+          <p class="muted small-note">  Just send DM</p>
+        </form>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Favour Ayomide Measharu</span
+        ><span>FM Digital &amp; Web · Create • Design • Grow</span>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="cases.js"></script>
+    <script src="profile.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

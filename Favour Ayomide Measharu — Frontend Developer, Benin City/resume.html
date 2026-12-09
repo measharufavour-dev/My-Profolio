@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-page="resume">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Resume — Favour   Measharu</title>
+    <meta name="description" content="Resume of Favour Ayomide Measharu, frontend developer in Benin City: experience, projects, skills and certifications." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="curtain" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"></div>
+
+    <!-- Liquid background: blobs merged by an SVG "goo" filter -->
+    <svg width="0" height="0" aria-hidden="true" focusable="false">
+      <filter id="goo">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="22" result="b" />
+        <feColorMatrix
+          in="b"
+          values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -11"
+        />
+      </filter>
+    </svg>
+    <div class="liquid" aria-hidden="true">
+      <i class="blob b1"></i><i class="blob b2"></i
+      ><i class="blob b3 follow"></i>
+    </div>
+
+    <header class="glass-bar">
+      <div class="wrap">
+        <nav aria-label="Main">
+          <a class="logo" href="#top">Favour<b>.</b></a>
+          <ul id="nav-links"></ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section wrap resume">
+      <p class="eyebrow" data-reveal>Resume</p>
+      <h1 class="page-title" data-split>Favour Ayomide Measharu.</h1>
+      <p class="role" data-reveal>Frontend Developer</p>
+      <p class="muted" id="resume-contact" data-reveal></p>
+      <div class="cta" data-reveal>
+        <a class="btn pri liquid-btn" href="Favour-Measharu-CV.pdf" download="Favour-Measharu-CV.pdf"><span>Download CV (PDF)</span></a>
+        <a class="btn liquid-btn" href="contact.html"><span>Get in touch</span></a>
+      </div>
+      <section class="r-block"><h2 data-split>Summary.</h2><p class="lede" id="summary" data-reveal></p></section>
+      <section class="r-block"><h2 data-split>Experience.</h2><div class="jobs" id="jobs"></div></section>
+      <section class="r-block"><h2 data-split>Projects.</h2><ul class="plain" id="cv-projects"></ul></section>
+      <section class="r-block"><h2 data-split>Skills.</h2><div class="skill-groups" id="skills"></div></section>
+      <section class="r-block"><h2 data-split>Certifications.</h2><ul class="plain" id="certs"></ul><p class="muted" id="education"></p></section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Favour Ayomide Measharu</span
+        ><span>FM Digital &amp; Web · Create • Design • Grow</span>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="cases.js"></script>
+    <script src="profile.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

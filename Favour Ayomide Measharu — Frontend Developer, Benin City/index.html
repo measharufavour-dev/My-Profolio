@@ -1,0 +1,245 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        font:
+          14px -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        background: #fff;
+        color: #000;
+      }
+      img {
+        max-width: 100%;
+      }
+      [hidden]:not([hidden="until-found" i]) {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body>
+    <title>Favour Ayomide Measharu — Frontend Developer, Benin City</title>
+    <meta
+      name="claude:search"
+      content="Portfolio website of a frontend developer in Benin City, Nigeria. Browse projects, read about her, view the resume and get in touch. Purple and navy design with liquid glass effects."
+    />
+    <meta
+      name="description"
+      content="Frontend developer in Benin City, Nigeria. I build fast, mobile-first websites with HTML, CSS, JavaScript and Firebase."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <div>
+      <div class="curtain" aria-hidden="true"></div>
+      <div class="progress" aria-hidden="true"></div>
+
+      <!-- Liquid background: blobs merged by an SVG "goo" filter -->
+      <svg width="0" height="0" aria-hidden="true" focusable="false">
+        <filter id="goo">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="22" result="b" />
+          <feColorMatrix
+            in="b"
+            values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -11"
+          />
+        </filter>
+      </svg>
+      <div class="liquid" aria-hidden="true">
+        <i class="blob b1"></i><i class="blob b2"></i
+        ><i class="blob b3 follow"></i>
+      </div>
+
+      <header class="glass-bar">
+        <div class="wrap">
+          <nav aria-label="Main">
+            <a class="logo" href="#top">Favour<b>.</b></a>
+            <ul id="nav-links"></ul>
+          </nav>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="wrap hero">
+          <div>
+            <p class="eyebrow" data-reveal></p>
+            <h1 data-split>
+              I'm Favour Measharu.
+              <span class="accent"> A Frontend developer.</span>
+            </h1>
+            
+            <p class="lede" data-reveal style="--i: 9">
+             I believe good design should communicate, good
+              development should solve problems, and every digital experience
+              should have a purpose.
+            </p>
+            <p class="or" data-reveal style="--i: 8">  <strong>  I'm driven by creativity, I'm guided by
+              curiosity, and I'm committed to <br> continuous growth.</strong>  </p>
+            <div class="cta" data-reveal style="--i: 10">
+              <a class="btn pri liquid-btn" href="#work"
+                ><span> My Projects</span></a
+              >
+              <a class="btn liquid-btn" href="#contact"
+                ><span>Get in touch</span></a
+              >
+            </div>
+          </div>
+          <div class="portrait" data-reveal style="--i: 4">
+            <div class="morph">
+              <img
+                src="img/me-home.jpeg"
+                alt="Portrait of Favour Ayomide Measharu in a navy dress against a navy backdrop"
+                width="1960"
+                height="1966"
+              />
+            </div>
+            <span class="pin glass"> meet me </span>
+          </div>
+        </section>
+
+        <div class="marquee" aria-label="Tools I use">
+          <div class="track" id="tools"></div>
+        </div>
+
+        <section class="section wrap" id="work">
+          <h2 data-split>My Projects.</h2>
+          <p class="sub" data-reveal>
+            I build Real sites, which I've hosted and Its live. Each one is
+            labelled honestly, so you know what it was built for.
+          </p>
+          <div class="work" id="projects"></div>
+          <a class="btn liquid-btn all" href="projects.html"
+            ><span>All projects →</span></a
+          >
+        </section>
+
+        <section class="section wrap" id="kind-words">
+          <h2 data-split>What My Clients Say.</h2>
+          <p class="sub" data-reveal>
+            Real reactions from business owners when I shared my demo sites with
+            them.
+          </p>
+          <div class="words" id="words"></div>
+        </section>
+
+        <section class="section design">
+          <div class="wrap">
+            <h2 data-split>And I design.</h2>
+            <p class="sub" data-reveal>
+              Logos, banners and social posts for my own brand, FM Digital &amp;
+              Web, and for clients. Good frontend starts with good visual taste.
+            </p>
+            <img
+              data-reveal
+              src="img/design.jpg"
+              alt="Three FM Digital and Web social media posters in purple and white"
+              loading="lazy"
+              width="1400"
+              height="350"
+            />
+          </div>
+        </section>
+
+        <section class="section wrap about" id="about">
+          <div class="about-photo" data-reveal>
+            <div class="morph alt">
+              <img
+                src="img/me-about.jpg"
+                alt="Favour smiling in a white lace top with an African print collar"
+                loading="lazy"
+                width="760"
+                height="688"
+              />
+            </div>
+          </div>
+          <div>
+            <h2 data-split>A little about me.</h2>
+            <p data-reveal>
+              <p>  I'm Favour Measharu, a Frontend Developer and Creative Designer
+              passionate about turning ideas into meaningful digital
+              experiences.</p>
+
+              <span>  I combine creativity and technology to build
+              functional, visually engaging websites and create designs that
+              help brands communicate, connect and stand out. From developing
+              websites and web applications to crafting visual identities and
+              promotional designs, I enjoy transforming concepts into purposeful
+              digital solutions. I believe good design should communicate, good
+              development should solve problems, and every digital experience
+              should have a purpose.</span>
+              
+           <p> <strong> I'm driven by creativity, guided by
+              curiosity, and committed to continuous growth.</strong></p> 
+              
+              
+            </p>
+            <a class="more" data-reveal href="about.html"> More about me →</a>
+          </div>
+        </section>
+
+        <section class="section contact" id="contact">
+          <div class="wrap">
+            <h2 data-split>Have a site to build? <em>Let's talk.</em></h2>
+            <p class="sub" data-reveal>
+              I'm based in Benin City, Nigeria. I work with teams and businesses
+              anywhere.
+            </p>
+            <div class="links" data-reveal>
+              <a class="big" id="email" href="#"></a>
+              <a class="big" id="phone" href="#"></a>
+            </div>
+            <div class="cta" data-reveal>
+              <a
+                class="btn pri liquid-btn"
+                id="wa"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                ><span>Chat on WhatsApp</span></a
+              >
+              <a
+                class="btn liquid-btn"
+                id="gh"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                ><span>GitHub ↗</span></a
+              >
+              <a
+                class="btn liquid-btn"
+                id="resume"
+                href="Favour-Measharu-CV.pdf"
+                download="Favour-Measharu-CV.pdf"
+                ><span>Download CV</span></a
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <div class="wrap">
+          <span>© Favour Measharu</span
+          ><span>FM Digital &amp; Web · Create • Design • Grow</span>
+        </div>
+      </footer>
+
+      <script src="data.js"></script>
+      <script src="profile.js"></script>
+      <script src="main.js"></script>
+    </div>
+  </body>
+</html>

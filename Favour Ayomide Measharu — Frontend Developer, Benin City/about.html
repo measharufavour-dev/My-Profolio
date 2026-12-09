@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-page="about">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>About — Favour Ayomide Measharu</title>
+    <meta name="description" content="About Favour Ayomide Measharu, a frontend developer and graphic designer in Benin City." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="curtain" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"></div>
+
+    <!-- Liquid background: blobs merged by an SVG "goo" filter -->
+    <svg width="0" height="0" aria-hidden="true" focusable="false">
+      <filter id="goo">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="22" result="b" />
+        <feColorMatrix
+          in="b"
+          values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -11"
+        />
+      </filter>
+    </svg>
+    <div class="liquid" aria-hidden="true">
+      <i class="blob b1"></i><i class="blob b2"></i
+      ><i class="blob b3 follow"></i>
+    </div>
+
+    <header class="glass-bar">
+      <div class="wrap">
+        <nav aria-label="Main">
+          <a class="logo" href="#top">Favour<b>.</b></a>
+          <ul id="nav-links"></ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section wrap about">
+        <div class="about-photo" data-reveal><div class="morph alt"><img src="img/me-about.jpg" alt="Favour smiling in a white lace top with an African print collar" width="760" height="688" /></div></div>
+        <div>
+          <p class="eyebrow" data-reveal>About</p>
+          <h1 class="page-title" data-split>A little about me.</h1>
+          <div id="about-text"></div>
+        </div>
+      </section>
+      <section class="wrap how">
+        <h2 data-split>How I work.</h2>
+        <div class="principles" id="principles"></div>
+      </section>
+      <section class="section wrap learn">
+        <p class="big-quote" id="learning" data-reveal></p>
+        <div class="cta" data-reveal>
+          <a class="btn pri liquid-btn" href="resume.html"><span>See my resume</span></a>
+          <a class="btn liquid-btn" href="contact.html"><span>Get in touch</span></a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© Favour Measharu</span
+        ><span>FM Digital &amp; Web · Create • Design • Grow</span>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="cases.js"></script>
+    <script src="profile.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

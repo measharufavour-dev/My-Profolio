@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-page="project">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Project — Favour Measharu</title>
+    <meta
+      name="description"
+      content="A project case study by Favour Ayomide Measharu, frontend developer."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="curtain" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"></div>
+
+    <!-- Liquid background: blobs merged by an SVG "goo" filter -->
+    <svg width="0" height="0" aria-hidden="true" focusable="false">
+      <filter id="goo">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="22" result="b" />
+        <feColorMatrix
+          in="b"
+          values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -11"
+        />
+      </filter>
+    </svg>
+    <div class="liquid" aria-hidden="true">
+      <i class="blob b1"></i><i class="blob b2"></i
+      ><i class="blob b3 follow"></i>
+    </div>
+
+    <header class="glass-bar">
+      <div class="wrap">
+        <nav aria-label="Main">
+          <a class="logo" href="#top">Favour<b>.</b></a>
+          <ul id="nav-links"></ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section wrap case" id="case" aria-live="polite"></main>
+    <footer>
+      <div class="wrap">
+        <span>© Favour Measharu</span
+        ><span>FM Digital &amp; Web · Create • Design • Grow</span>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="cases.js"></script>
+    <script src="profile.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
