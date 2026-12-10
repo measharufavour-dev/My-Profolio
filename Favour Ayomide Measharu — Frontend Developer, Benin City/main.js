@@ -431,9 +431,39 @@
     });
   }
 
+  /* ── Phone menu: a button that opens the nav links ── */
+  function mobileMenu() {
+    const nav = $("nav");
+    const btn = document.createElement("button");
+    btn.className = "menu-btn";
+    btn.type = "button";
+    btn.setAttribute("aria-expanded", "false");
+    btn.setAttribute("aria-controls", "nav-links");
+    btn.innerHTML =
+      '<span class="bars" aria-hidden="true"></span><span>Menu</span>';
+    nav.append(btn);
+    const setOpen = (open) => {
+      nav.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", String(open));
+    };
+    btn.addEventListener("click", () =>
+      setOpen(!nav.classList.contains("open")),
+    );
+    nav.addEventListener(
+      "click",
+      (e) => e.target.closest("a") && setOpen(false),
+    );
+    document.addEventListener(
+      "click",
+      (e) => !nav.contains(e.target) && setOpen(false),
+    );
+    addEventListener("keydown", (e) => e.key === "Escape" && setOpen(false));
+  }
+
   /* ── Boot ── */
   document.documentElement.classList.add("js");
   mount("#nav-links", NAV, templates.nav);
+  mobileMenu();
   renderChrome();
   pages[document.documentElement.dataset.page ?? "home"]?.();
   $$("[data-split]").forEach(splitWords);
